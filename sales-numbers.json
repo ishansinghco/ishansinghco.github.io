@@ -1,0 +1,1038 @@
+{
+ "name": "What 23 companies spend on sales",
+ "author": "Ishan Singh",
+ "url": "https://ishansingh.info/companies/",
+ "updated": "2026-12-25",
+ "units": "US dollars, millions",
+ "notes": "commission is the cost booked for the year, not cash paid. cost_of_1_new_sales is sales and marketing divided by revenue growth.",
+ "companies": [
+  {
+   "name": "Cisco",
+   "page": "https://ishansingh.info/companies/cisco/",
+   "years": [
+    {
+     "year_ended": "2023-07-29",
+     "revenue": 56998,
+     "revenue_growth": 5441,
+     "sales_and_marketing": 9880,
+     "commission": 723,
+     "commission_per_100_revenue": 1.27,
+     "cost_of_1_new_sales": 1.82,
+     "filing": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000111/0000858877-25-000111-index.htm"
+    },
+    {
+     "year_ended": "2024-07-27",
+     "revenue": 53803,
+     "revenue_growth": -3195,
+     "sales_and_marketing": 10364,
+     "commission": 742,
+     "commission_per_100_revenue": 1.38,
+     "cost_of_1_new_sales": null,
+     "filing": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000132/0000858877-26-000132-index.htm"
+    },
+    {
+     "year_ended": "2025-07-26",
+     "revenue": 56654,
+     "revenue_growth": 2851,
+     "sales_and_marketing": 10966,
+     "commission": 957,
+     "commission_per_100_revenue": 1.69,
+     "cost_of_1_new_sales": 3.85,
+     "filing": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000132/0000858877-26-000132-index.htm"
+    },
+    {
+     "year_ended": "2026-07-25",
+     "revenue": 63325,
+     "revenue_growth": 6671,
+     "sales_and_marketing": 11559,
+     "commission": 942,
+     "commission_per_100_revenue": 1.49,
+     "cost_of_1_new_sales": 1.73,
+     "filing": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000132/0000858877-26-000132-index.htm"
+    }
+   ]
+  },
+  {
+   "name": "Salesforce",
+   "page": "https://ishansingh.info/companies/salesforce/",
+   "years": [
+    {
+     "year_ended": "2023-01-31",
+     "revenue": 31352,
+     "revenue_growth": 4860,
+     "sales_and_marketing": 13526,
+     "commission": 1668,
+     "commission_per_100_revenue": 5.32,
+     "cost_of_1_new_sales": 2.78,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000006/0001108524-25-000006-index.htm"
+    },
+    {
+     "year_ended": "2024-01-31",
+     "revenue": 34857,
+     "revenue_growth": 3505,
+     "sales_and_marketing": 12877,
+     "commission": 1925,
+     "commission_per_100_revenue": 5.52,
+     "cost_of_1_new_sales": 3.67,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/0001108524-26-000060-index.htm"
+    },
+    {
+     "year_ended": "2025-01-31",
+     "revenue": 37895,
+     "revenue_growth": 3038,
+     "sales_and_marketing": 13257,
+     "commission": 2095,
+     "commission_per_100_revenue": 5.53,
+     "cost_of_1_new_sales": 4.36,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/0001108524-26-000060-index.htm"
+    },
+    {
+     "year_ended": "2026-01-31",
+     "revenue": 41525,
+     "revenue_growth": 3630,
+     "sales_and_marketing": 14345,
+     "commission": 2197,
+     "commission_per_100_revenue": 5.29,
+     "cost_of_1_new_sales": 3.95,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/0001108524-26-000060-index.htm"
+    }
+   ]
+  },
+  {
+   "name": "ServiceNow",
+   "page": "https://ishansingh.info/companies/servicenow/",
+   "years": [
+    {
+     "year_ended": "2022-12-31",
+     "revenue": 7245,
+     "revenue_growth": 1349,
+     "sales_and_marketing": 2814,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 2.09,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1373715/000137371525000010/0001373715-25-000010-index.htm"
+    },
+    {
+     "year_ended": "2023-12-31",
+     "revenue": 8971,
+     "revenue_growth": 1726,
+     "sales_and_marketing": 3301,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 1.91,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/0001373715-26-000007-index.htm"
+    },
+    {
+     "year_ended": "2024-12-31",
+     "revenue": 10984,
+     "revenue_growth": 2013,
+     "sales_and_marketing": 3854,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 1.91,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/0001373715-26-000007-index.htm"
+    },
+    {
+     "year_ended": "2025-12-31",
+     "revenue": 13278,
+     "revenue_growth": 2294,
+     "sales_and_marketing": 4388,
+     "commission": 621,
+     "commission_per_100_revenue": 4.68,
+     "cost_of_1_new_sales": 1.91,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/0001373715-26-000007-index.htm"
+    }
+   ]
+  },
+  {
+   "name": "Gartner",
+   "page": "https://ishansingh.info/companies/gartner/",
+   "years": [
+    {
+     "year_ended": "2022-12-31",
+     "revenue": 5475.846,
+     "revenue_growth": 741.884,
+     "sales_and_marketing": null,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": null,
+     "filing": "https://www.sec.gov/Archives/edgar/data/749251/000074925125000008/0000749251-25-000008-index.htm"
+    },
+    {
+     "year_ended": "2023-12-31",
+     "revenue": 5906.956,
+     "revenue_growth": 431.11,
+     "sales_and_marketing": null,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": null,
+     "filing": "https://www.sec.gov/Archives/edgar/data/749251/000074925126000112/0000749251-26-000112-index.htm"
+    },
+    {
+     "year_ended": "2024-12-31",
+     "revenue": 6267.411,
+     "revenue_growth": 360.455,
+     "sales_and_marketing": null,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": null,
+     "filing": "https://www.sec.gov/Archives/edgar/data/749251/000074925126000112/0000749251-26-000112-index.htm"
+    },
+    {
+     "year_ended": "2025-12-31",
+     "revenue": 6497.226,
+     "revenue_growth": 229.815,
+     "sales_and_marketing": null,
+     "commission": 612.3,
+     "commission_per_100_revenue": 9.42,
+     "cost_of_1_new_sales": null,
+     "filing": "https://www.sec.gov/Archives/edgar/data/749251/000074925126000112/0000749251-26-000112-index.htm"
+    }
+   ]
+  },
+  {
+   "name": "Palo Alto Networks",
+   "page": "https://ishansingh.info/companies/palo-alto-networks/",
+   "years": [
+    {
+     "year_ended": "2023-07-31",
+     "revenue": 6892.7,
+     "revenue_growth": 1391.2,
+     "sales_and_marketing": 2544,
+     "commission": 413.4,
+     "commission_per_100_revenue": 6,
+     "cost_of_1_new_sales": 1.83,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1327567/000132756725000027/0001327567-25-000027-index.htm"
+    },
+    {
+     "year_ended": "2024-07-31",
+     "revenue": 8027,
+     "revenue_growth": 1134.3,
+     "sales_and_marketing": 2794,
+     "commission": 446,
+     "commission_per_100_revenue": 5.56,
+     "cost_of_1_new_sales": 2.46,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000023/0001327567-26-000023-index.htm"
+    },
+    {
+     "year_ended": "2025-07-31",
+     "revenue": 9221,
+     "revenue_growth": 1194,
+     "sales_and_marketing": 3100,
+     "commission": 481,
+     "commission_per_100_revenue": 5.22,
+     "cost_of_1_new_sales": 2.6,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000023/0001327567-26-000023-index.htm"
+    },
+    {
+     "year_ended": "2026-07-31",
+     "revenue": 11480,
+     "revenue_growth": 2259,
+     "sales_and_marketing": 3931,
+     "commission": 590,
+     "commission_per_100_revenue": 5.14,
+     "cost_of_1_new_sales": 1.74,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000023/0001327567-26-000023-index.htm"
+    }
+   ]
+  },
+  {
+   "name": "Fortinet",
+   "page": "https://ishansingh.info/companies/fortinet/",
+   "years": [
+    {
+     "year_ended": "2022-12-31",
+     "revenue": 4417.4,
+     "revenue_growth": 1075.2,
+     "sales_and_marketing": 1686.1,
+     "commission": 223.3,
+     "commission_per_100_revenue": 5.06,
+     "cost_of_1_new_sales": 1.57,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1262039/000126203925000011/0001262039-25-000011-index.htm"
+    },
+    {
+     "year_ended": "2023-12-31",
+     "revenue": 5304.8,
+     "revenue_growth": 887.4,
+     "sales_and_marketing": 2006,
+     "commission": 266.3,
+     "commission_per_100_revenue": 5.02,
+     "cost_of_1_new_sales": 2.26,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000007/0001262039-26-000007-index.htm"
+    },
+    {
+     "year_ended": "2024-12-31",
+     "revenue": 5955.8,
+     "revenue_growth": 651,
+     "sales_and_marketing": 2044.8,
+     "commission": 293.7,
+     "commission_per_100_revenue": 4.93,
+     "cost_of_1_new_sales": 3.14,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000007/0001262039-26-000007-index.htm"
+    },
+    {
+     "year_ended": "2025-12-31",
+     "revenue": 6799.6,
+     "revenue_growth": 843.8,
+     "sales_and_marketing": 2347.5,
+     "commission": 336.3,
+     "commission_per_100_revenue": 4.95,
+     "cost_of_1_new_sales": 2.78,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000007/0001262039-26-000007-index.htm"
+    }
+   ]
+  },
+  {
+   "name": "CrowdStrike",
+   "page": "https://ishansingh.info/companies/crowdstrike/",
+   "years": [
+    {
+     "year_ended": "2023-01-31",
+     "revenue": 2241.236,
+     "revenue_growth": 789.642,
+     "sales_and_marketing": 904.409,
+     "commission": 170.808,
+     "commission_per_100_revenue": 7.62,
+     "cost_of_1_new_sales": 1.15,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1535527/000153552725000009/0001535527-25-000009-index.htm"
+    },
+    {
+     "year_ended": "2024-01-31",
+     "revenue": 3055.555,
+     "revenue_growth": 814.319,
+     "sales_and_marketing": 1140.275,
+     "commission": 238.901,
+     "commission_per_100_revenue": 7.82,
+     "cost_of_1_new_sales": 1.4,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000010/0001535527-26-000010-index.htm"
+    },
+    {
+     "year_ended": "2025-01-31",
+     "revenue": 3953.624,
+     "revenue_growth": 898.069,
+     "sales_and_marketing": 1523.001,
+     "commission": 318.837,
+     "commission_per_100_revenue": 8.06,
+     "cost_of_1_new_sales": 1.7,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000010/0001535527-26-000010-index.htm"
+    },
+    {
+     "year_ended": "2026-01-31",
+     "revenue": 4812.005,
+     "revenue_growth": 858.381,
+     "sales_and_marketing": 1831.254,
+     "commission": 449.4,
+     "commission_per_100_revenue": 9.34,
+     "cost_of_1_new_sales": 2.13,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000010/0001535527-26-000010-index.htm"
+    }
+   ]
+  },
+  {
+   "name": "Workday",
+   "page": "https://ishansingh.info/companies/workday/",
+   "years": [
+    {
+     "year_ended": "2023-01-31",
+     "revenue": 6216,
+     "revenue_growth": 1077,
+     "sales_and_marketing": 1842,
+     "commission": 175,
+     "commission_per_100_revenue": 2.82,
+     "cost_of_1_new_sales": 1.71,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1327811/000132781125000056/0001327811-25-000056-index.htm"
+    },
+    {
+     "year_ended": "2024-01-31",
+     "revenue": 7259,
+     "revenue_growth": 1043,
+     "sales_and_marketing": 2139,
+     "commission": 213,
+     "commission_per_100_revenue": 2.93,
+     "cost_of_1_new_sales": 2.05,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/0001327811-26-000014-index.htm"
+    },
+    {
+     "year_ended": "2025-01-31",
+     "revenue": 8446,
+     "revenue_growth": 1187,
+     "sales_and_marketing": 2432,
+     "commission": 251,
+     "commission_per_100_revenue": 2.97,
+     "cost_of_1_new_sales": 2.05,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/0001327811-26-000014-index.htm"
+    },
+    {
+     "year_ended": "2026-01-31",
+     "revenue": 9552,
+     "revenue_growth": 1106,
+     "sales_and_marketing": 2616,
+     "commission": 292,
+     "commission_per_100_revenue": 3.06,
+     "cost_of_1_new_sales": 2.37,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/0001327811-26-000014-index.htm"
+    }
+   ]
+  },
+  {
+   "name": "Zoom",
+   "page": "https://ishansingh.info/companies/zoom/",
+   "years": [
+    {
+     "year_ended": "2023-01-31",
+     "revenue": 4392.96,
+     "revenue_growth": 293.096,
+     "sales_and_marketing": 1696.59,
+     "commission": 259.368,
+     "commission_per_100_revenue": 5.9,
+     "cost_of_1_new_sales": 5.79,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1585521/000158552125000042/0001585521-25-000042-index.htm"
+    },
+    {
+     "year_ended": "2024-01-31",
+     "revenue": 4527.224,
+     "revenue_growth": 134.264,
+     "sales_and_marketing": 1541.307,
+     "commission": 270.7,
+     "commission_per_100_revenue": 5.98,
+     "cost_of_1_new_sales": 11.48,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1585521/000158552126000030/0001585521-26-000030-index.htm"
+    },
+    {
+     "year_ended": "2025-01-31",
+     "revenue": 4665.433,
+     "revenue_growth": 138.209,
+     "sales_and_marketing": 1427.384,
+     "commission": 282.103,
+     "commission_per_100_revenue": 6.05,
+     "cost_of_1_new_sales": 10.33,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1585521/000158552126000030/0001585521-26-000030-index.htm"
+    },
+    {
+     "year_ended": "2026-01-31",
+     "revenue": 4868.769,
+     "revenue_growth": 203.336,
+     "sales_and_marketing": 1388.297,
+     "commission": 283.4,
+     "commission_per_100_revenue": 5.82,
+     "cost_of_1_new_sales": 6.83,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1585521/000158552126000030/0001585521-26-000030-index.htm"
+    }
+   ]
+  },
+  {
+   "name": "Adobe",
+   "page": "https://ishansingh.info/companies/adobe/",
+   "years": [
+    {
+     "year_ended": "2022-12-02",
+     "revenue": 17606,
+     "revenue_growth": 1821,
+     "sales_and_marketing": 4968,
+     "commission": 238,
+     "commission_per_100_revenue": 1.35,
+     "cost_of_1_new_sales": 2.73,
+     "filing": "https://www.sec.gov/Archives/edgar/data/796343/000079634325000004/0000796343-25-000004-index.htm"
+    },
+    {
+     "year_ended": "2023-12-01",
+     "revenue": 19409,
+     "revenue_growth": 1803,
+     "sales_and_marketing": 5351,
+     "commission": 254,
+     "commission_per_100_revenue": 1.31,
+     "cost_of_1_new_sales": 2.97,
+     "filing": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/0000796343-26-000003-index.htm"
+    },
+    {
+     "year_ended": "2024-11-29",
+     "revenue": 21505,
+     "revenue_growth": 2096,
+     "sales_and_marketing": 5764,
+     "commission": 272,
+     "commission_per_100_revenue": 1.26,
+     "cost_of_1_new_sales": 2.75,
+     "filing": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/0000796343-26-000003-index.htm"
+    },
+    {
+     "year_ended": "2025-11-28",
+     "revenue": 23769,
+     "revenue_growth": 2264,
+     "sales_and_marketing": 6488,
+     "commission": 282,
+     "commission_per_100_revenue": 1.19,
+     "cost_of_1_new_sales": 2.87,
+     "filing": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/0000796343-26-000003-index.htm"
+    }
+   ]
+  },
+  {
+   "name": "Docusign",
+   "page": "https://ishansingh.info/companies/docusign/",
+   "years": [
+    {
+     "year_ended": "2023-01-31",
+     "revenue": 2515.915,
+     "revenue_growth": 408.702,
+     "sales_and_marketing": 1242.711,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 3.04,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1261333/000126133325000024/0001261333-25-000024-index.htm"
+    },
+    {
+     "year_ended": "2024-01-31",
+     "revenue": 2761.882,
+     "revenue_growth": 245.967,
+     "sales_and_marketing": 1168.137,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 4.75,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000021/0001261333-26-000021-index.htm"
+    },
+    {
+     "year_ended": "2025-01-31",
+     "revenue": 2976.739,
+     "revenue_growth": 214.857,
+     "sales_and_marketing": 1160.993,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 5.4,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000021/0001261333-26-000021-index.htm"
+    },
+    {
+     "year_ended": "2026-01-31",
+     "revenue": 3219.5,
+     "revenue_growth": 242.761,
+     "sales_and_marketing": 1203.885,
+     "commission": 227.2,
+     "commission_per_100_revenue": 7.06,
+     "cost_of_1_new_sales": 4.96,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000021/0001261333-26-000021-index.htm"
+    }
+   ]
+  },
+  {
+   "name": "Zscaler",
+   "page": "https://ishansingh.info/companies/zscaler/",
+   "years": [
+    {
+     "year_ended": "2023-07-31",
+     "revenue": 1616.952,
+     "revenue_growth": 526.006,
+     "sales_and_marketing": 959.102,
+     "commission": 98.718,
+     "commission_per_100_revenue": 6.11,
+     "cost_of_1_new_sales": 1.82,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1713683/000171368325000158/0001713683-25-000158-index.htm"
+    },
+    {
+     "year_ended": "2024-07-31",
+     "revenue": 2167.771,
+     "revenue_growth": 550.819,
+     "sales_and_marketing": 1100.239,
+     "commission": 130.139,
+     "commission_per_100_revenue": 6,
+     "cost_of_1_new_sales": 2,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000157/0001713683-26-000157-index.htm"
+    },
+    {
+     "year_ended": "2025-07-31",
+     "revenue": 2673.115,
+     "revenue_growth": 505.344,
+     "sales_and_marketing": 1259.158,
+     "commission": 166.31,
+     "commission_per_100_revenue": 6.22,
+     "cost_of_1_new_sales": 2.49,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000157/0001713683-26-000157-index.htm"
+    },
+    {
+     "year_ended": "2026-07-31",
+     "revenue": 3352.523,
+     "revenue_growth": 679.408,
+     "sales_and_marketing": 1495.812,
+     "commission": 203.7,
+     "commission_per_100_revenue": 6.08,
+     "cost_of_1_new_sales": 2.2,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000157/0001713683-26-000157-index.htm"
+    }
+   ]
+  },
+  {
+   "name": "HubSpot",
+   "page": "https://ishansingh.info/companies/hubspot/",
+   "years": [
+    {
+     "year_ended": "2022-12-31",
+     "revenue": 1730.969,
+     "revenue_growth": 430.311,
+     "sales_and_marketing": 886.069,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 2.06,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1404655/000095017025018873/0000950170-25-018873-index.htm"
+    },
+    {
+     "year_ended": "2023-12-31",
+     "revenue": 2170.23,
+     "revenue_growth": 439.261,
+     "sales_and_marketing": 1068.56,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 2.43,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526046646/0001193125-26-046646-index.htm"
+    },
+    {
+     "year_ended": "2024-12-31",
+     "revenue": 2627.543,
+     "revenue_growth": 457.313,
+     "sales_and_marketing": 1218.844,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 2.67,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526046646/0001193125-26-046646-index.htm"
+    },
+    {
+     "year_ended": "2025-12-31",
+     "revenue": 3131.266,
+     "revenue_growth": 503.723,
+     "sales_and_marketing": 1379.376,
+     "commission": 187.8,
+     "commission_per_100_revenue": 6,
+     "cost_of_1_new_sales": 2.74,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526046646/0001193125-26-046646-index.htm"
+    }
+   ]
+  },
+  {
+   "name": "Okta",
+   "page": "https://ishansingh.info/companies/okta/",
+   "years": [
+    {
+     "year_ended": "2023-01-31",
+     "revenue": 1858,
+     "revenue_growth": 558,
+     "sales_and_marketing": 1066,
+     "commission": 84,
+     "commission_per_100_revenue": 4.52,
+     "cost_of_1_new_sales": 1.91,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1660134/000166013425000049/0001660134-25-000049-index.htm"
+    },
+    {
+     "year_ended": "2024-01-31",
+     "revenue": 2263,
+     "revenue_growth": 405,
+     "sales_and_marketing": 1036,
+     "commission": 104,
+     "commission_per_100_revenue": 4.6,
+     "cost_of_1_new_sales": 2.56,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000020/0001660134-26-000020-index.htm"
+    },
+    {
+     "year_ended": "2025-01-31",
+     "revenue": 2610,
+     "revenue_growth": 347,
+     "sales_and_marketing": 965,
+     "commission": 130,
+     "commission_per_100_revenue": 4.98,
+     "cost_of_1_new_sales": 2.78,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000020/0001660134-26-000020-index.htm"
+    },
+    {
+     "year_ended": "2026-01-31",
+     "revenue": 2919,
+     "revenue_growth": 309,
+     "sales_and_marketing": 1018,
+     "commission": 161,
+     "commission_per_100_revenue": 5.52,
+     "cost_of_1_new_sales": 3.29,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000020/0001660134-26-000020-index.htm"
+    }
+   ]
+  },
+  {
+   "name": "Snowflake",
+   "page": "https://ishansingh.info/companies/snowflake/",
+   "years": [
+    {
+     "year_ended": "2023-01-31",
+     "revenue": 2065.659,
+     "revenue_growth": 846.332,
+     "sales_and_marketing": 1106.507,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 1.31,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1640147/000164014725000052/0001640147-25-000052-index.htm"
+    },
+    {
+     "year_ended": "2024-01-31",
+     "revenue": 2806.489,
+     "revenue_growth": 740.83,
+     "sales_and_marketing": 1391.747,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 1.88,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000008/0001640147-26-000008-index.htm"
+    },
+    {
+     "year_ended": "2025-01-31",
+     "revenue": 3626.396,
+     "revenue_growth": 819.907,
+     "sales_and_marketing": 1672.092,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 2.04,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000008/0001640147-26-000008-index.htm"
+    },
+    {
+     "year_ended": "2026-01-31",
+     "revenue": 4683.946,
+     "revenue_growth": 1057.55,
+     "sales_and_marketing": 2062.137,
+     "commission": 140.4,
+     "commission_per_100_revenue": 3,
+     "cost_of_1_new_sales": 1.95,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000008/0001640147-26-000008-index.htm"
+    }
+   ]
+  },
+  {
+   "name": "Cloudflare",
+   "page": "https://ishansingh.info/companies/cloudflare/",
+   "years": [
+    {
+     "year_ended": "2022-12-31",
+     "revenue": 975.241,
+     "revenue_growth": 318.815,
+     "sales_and_marketing": 465.762,
+     "commission": 45.115,
+     "commission_per_100_revenue": 4.63,
+     "cost_of_1_new_sales": 1.46,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1477333/000147733325000043/0001477333-25-000043-index.htm"
+    },
+    {
+     "year_ended": "2023-12-31",
+     "revenue": 1296.745,
+     "revenue_growth": 321.504,
+     "sales_and_marketing": 599.117,
+     "commission": 61.374,
+     "commission_per_100_revenue": 4.73,
+     "cost_of_1_new_sales": 1.86,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/0001477333-26-000016-index.htm"
+    },
+    {
+     "year_ended": "2024-12-31",
+     "revenue": 1669.626,
+     "revenue_growth": 372.881,
+     "sales_and_marketing": 745.791,
+     "commission": 77.822,
+     "commission_per_100_revenue": 4.66,
+     "cost_of_1_new_sales": 2,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/0001477333-26-000016-index.htm"
+    },
+    {
+     "year_ended": "2025-12-31",
+     "revenue": 2167.937,
+     "revenue_growth": 498.311,
+     "sales_and_marketing": 920.817,
+     "commission": 101.6,
+     "commission_per_100_revenue": 4.69,
+     "cost_of_1_new_sales": 1.85,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/0001477333-26-000016-index.htm"
+    }
+   ]
+  },
+  {
+   "name": "Toast",
+   "page": "https://ishansingh.info/companies/toast/",
+   "years": [
+    {
+     "year_ended": "2022-12-31",
+     "revenue": 2731,
+     "revenue_growth": 1026,
+     "sales_and_marketing": 319,
+     "commission": 44,
+     "commission_per_100_revenue": 1.61,
+     "cost_of_1_new_sales": 0.31,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1650164/000165016425000072/0001650164-25-000072-index.htm"
+    },
+    {
+     "year_ended": "2023-12-31",
+     "revenue": 3865,
+     "revenue_growth": 1134,
+     "sales_and_marketing": 401,
+     "commission": 62,
+     "commission_per_100_revenue": 1.6,
+     "cost_of_1_new_sales": 0.35,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1650164/000165016426000057/0001650164-26-000057-index.htm"
+    },
+    {
+     "year_ended": "2024-12-31",
+     "revenue": 4960,
+     "revenue_growth": 1095,
+     "sales_and_marketing": 470,
+     "commission": 82,
+     "commission_per_100_revenue": 1.65,
+     "cost_of_1_new_sales": 0.43,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1650164/000165016426000057/0001650164-26-000057-index.htm"
+    },
+    {
+     "year_ended": "2025-12-31",
+     "revenue": 6153,
+     "revenue_growth": 1193,
+     "sales_and_marketing": 571,
+     "commission": 99,
+     "commission_per_100_revenue": 1.61,
+     "cost_of_1_new_sales": 0.48,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1650164/000165016426000057/0001650164-26-000057-index.htm"
+    }
+   ]
+  },
+  {
+   "name": "ZoomInfo",
+   "page": "https://ishansingh.info/companies/zoominfo/",
+   "years": [
+    {
+     "year_ended": "2022-12-31",
+     "revenue": 1098,
+     "revenue_growth": 350.8,
+     "sales_and_marketing": 379.3,
+     "commission": 65.9,
+     "commission_per_100_revenue": 6,
+     "cost_of_1_new_sales": 1.08,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1794515/000179451525000045/0001794515-25-000045-index.htm"
+    },
+    {
+     "year_ended": "2023-12-31",
+     "revenue": 1239.5,
+     "revenue_growth": 141.5,
+     "sales_and_marketing": 408.5,
+     "commission": 75.3,
+     "commission_per_100_revenue": 6.08,
+     "cost_of_1_new_sales": 2.89,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1794515/000179451526000012/0001794515-26-000012-index.htm"
+    },
+    {
+     "year_ended": "2024-12-31",
+     "revenue": 1214.3,
+     "revenue_growth": -25.2,
+     "sales_and_marketing": 414.1,
+     "commission": 67.6,
+     "commission_per_100_revenue": 5.57,
+     "cost_of_1_new_sales": null,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1794515/000179451526000012/0001794515-26-000012-index.htm"
+    },
+    {
+     "year_ended": "2025-12-31",
+     "revenue": 1249.5,
+     "revenue_growth": 35.2,
+     "sales_and_marketing": 414.6,
+     "commission": 90.2,
+     "commission_per_100_revenue": 7.22,
+     "cost_of_1_new_sales": 11.78,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1794515/000179451526000012/0001794515-26-000012-index.htm"
+    }
+   ]
+  },
+  {
+   "name": "Airbnb",
+   "page": "https://ishansingh.info/companies/airbnb/",
+   "years": [
+    {
+     "year_ended": "2022-12-31",
+     "revenue": 8399,
+     "revenue_growth": 2407,
+     "sales_and_marketing": 1516,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 0.63,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1559720/000155972025000010/0001559720-25-000010-index.htm"
+    },
+    {
+     "year_ended": "2023-12-31",
+     "revenue": 9917,
+     "revenue_growth": 1518,
+     "sales_and_marketing": 1763,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 1.16,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/0001559720-26-000004-index.htm"
+    },
+    {
+     "year_ended": "2024-12-31",
+     "revenue": 11102,
+     "revenue_growth": 1185,
+     "sales_and_marketing": 2148,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 1.81,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/0001559720-26-000004-index.htm"
+    },
+    {
+     "year_ended": "2025-12-31",
+     "revenue": 12241,
+     "revenue_growth": 1139,
+     "sales_and_marketing": 2588,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 2.27,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/0001559720-26-000004-index.htm"
+    }
+   ]
+  },
+  {
+   "name": "Figma",
+   "page": "https://ishansingh.info/companies/figma/",
+   "years": [
+    {
+     "year_ended": "2024-12-31",
+     "revenue": 749.011,
+     "revenue_growth": 244.137,
+     "sales_and_marketing": 472.076,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 1.93,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026009228/0001628280-26-009228-index.htm"
+    },
+    {
+     "year_ended": "2025-12-31",
+     "revenue": 1055.788,
+     "revenue_growth": 306.777,
+     "sales_and_marketing": 575.508,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 1.88,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026009228/0001628280-26-009228-index.htm"
+    }
+   ]
+  },
+  {
+   "name": "Shopify",
+   "page": "https://ishansingh.info/companies/shopify/",
+   "years": [
+    {
+     "year_ended": "2023-12-31",
+     "revenue": 7060,
+     "revenue_growth": 1460,
+     "sales_and_marketing": 1220,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 0.84,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/0001594805-26-000007-index.htm"
+    },
+    {
+     "year_ended": "2024-12-31",
+     "revenue": 8880,
+     "revenue_growth": 1820,
+     "sales_and_marketing": 1393,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 0.77,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/0001594805-26-000007-index.htm"
+    },
+    {
+     "year_ended": "2025-12-31",
+     "revenue": 11556,
+     "revenue_growth": 2676,
+     "sales_and_marketing": 1663,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 0.62,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/0001594805-26-000007-index.htm"
+    }
+   ]
+  },
+  {
+   "name": "Microsoft",
+   "page": "https://ishansingh.info/companies/microsoft/",
+   "years": [
+    {
+     "year_ended": "2023-06-30",
+     "revenue": 211915,
+     "revenue_growth": 13645,
+     "sales_and_marketing": 22759,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 1.67,
+     "filing": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/0000950170-25-100235-index.htm"
+    },
+    {
+     "year_ended": "2024-06-30",
+     "revenue": 245122,
+     "revenue_growth": 33207,
+     "sales_and_marketing": 24456,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 0.74,
+     "filing": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.htm"
+    },
+    {
+     "year_ended": "2025-06-30",
+     "revenue": 281724,
+     "revenue_growth": 36602,
+     "sales_and_marketing": 25654,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 0.7,
+     "filing": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.htm"
+    },
+    {
+     "year_ended": "2026-06-30",
+     "revenue": 331839,
+     "revenue_growth": 50115,
+     "sales_and_marketing": 26710,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 0.53,
+     "filing": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.htm"
+    }
+   ]
+  },
+  {
+   "name": "Duolingo",
+   "page": "https://ishansingh.info/companies/duolingo/",
+   "years": [
+    {
+     "year_ended": "2022-12-31",
+     "revenue": 369.495,
+     "revenue_growth": 118.723,
+     "sales_and_marketing": 66.967,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 0.56,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1562088/000156208825000042/0001562088-25-000042-index.htm"
+    },
+    {
+     "year_ended": "2023-12-31",
+     "revenue": 531.109,
+     "revenue_growth": 161.614,
+     "sales_and_marketing": 75.788,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 0.47,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026012494/0001628280-26-012494-index.htm"
+    },
+    {
+     "year_ended": "2024-12-31",
+     "revenue": 748.024,
+     "revenue_growth": 216.915,
+     "sales_and_marketing": 90.494,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 0.42,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026012494/0001628280-26-012494-index.htm"
+    },
+    {
+     "year_ended": "2025-12-31",
+     "revenue": 1037.589,
+     "revenue_growth": 289.565,
+     "sales_and_marketing": 125.677,
+     "commission": null,
+     "commission_per_100_revenue": null,
+     "cost_of_1_new_sales": 0.43,
+     "filing": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026012494/0001628280-26-012494-index.htm"
+    }
+   ]
+  }
+ ]
+}
