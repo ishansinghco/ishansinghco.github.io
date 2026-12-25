@@ -16,7 +16,7 @@ const title = 'Ishan Singh | Open sales data and projects';
 const desc = `Ishan Singh, founder of CrackSales, shares open data on what ${list.length} companies spend on sales, taken from their annual reports.`;
 const ld = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'ProfilePage', url: HERE, name: title, dateModified: '2026-12-25', mainEntity: { '@id': `${ME}/#ishan-singh` } },
-  { '@type': 'Person', '@id': `${ME}/#ishan-singh`, name: 'Ishan Singh', url: `${ME}/`, image: `${ME}/ishan-singh.jpg`, jobTitle: 'Founder and COO', worksFor: { '@type': 'Organization', '@id': 'https://cracksales.com/#organization', name: 'CrackSales', url: 'https://cracksales.com/' }, sameAs: ['https://github.com/ishansinghco', HERE, 'https://www.linkedin.com/in/ishansinghco', 'https://cracksales.com/ishan-singh'] },
+  { '@type': 'Person', '@id': `${ME}/#ishan-singh`, name: 'Ishan Singh', url: `${ME}/`, image: `${ME}/ishan-singh.jpg`, jobTitle: 'Founder and COO', worksFor: { '@type': 'Organization', '@id': 'https://cracksales.com/#organization', name: 'CrackSales', url: 'https://cracksales.com/' }, sameAs: ['https://github.com/ishansinghco', HERE, 'https://www.linkedin.com/in/ishansinghco', 'https://cracksales.com/ishan-singh', 'https://orcid.org/0009-0004-7287-2577', 'https://dev.to/ishansinghco', 'https://www.producthunt.com/@ishansingh', 'https://gravatar.com/ishansinghco', 'https://about.me/ishansinghco', 'https://ishansinghco.notion.site/Ishan-Singh-e7f3f471276648e39bb55764138dab81'] },
   { '@type': 'Dataset', name: `What ${list.length} companies spend on sales`, description: 'Revenue, sales and marketing spend, sales commission cost and the cost of $1 of new sales, by company and year, from annual reports filed with the SEC.', url: HERE, sameAs: `${ME}/companies/`, creator: { '@id': `${ME}/#ishan-singh` }, isAccessibleForFree: true, distribution: [{ '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: `${HERE}sales-numbers.csv` }, { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${HERE}sales-numbers.json` }] },
 ] };
 const html = `<!doctype html>
@@ -72,7 +72,7 @@ ${list.map((r) => `<tr><th scope="row"><a href="${ME}/companies/${slug(r.company
 </section>
 <section>
 <h2>More about me</h2>
-<p class="intro">My story and the rest of my work are on <a href="${ME}/">ishansingh.info</a>. You can also find me on <a rel="me" href="https://www.linkedin.com/in/ishansinghco">LinkedIn</a> and <a rel="me" href="https://github.com/ishansinghco">GitHub</a>, or write to <a href="mailto:ishans@cracksales.com">ishans@cracksales.com</a>. Tell me if you find a mistake in the data.</p>
+<p class="intro">My story and the rest of my work are on <a href="${ME}/">ishansingh.info</a>. You can also find me on <a rel="me" href="https://www.linkedin.com/in/ishansinghco">LinkedIn</a>, <a rel="me" href="https://dev.to/ishansinghco">DEV</a> and <a rel="me" href="https://orcid.org/0009-0004-7287-2577">ORCID</a>, or write to <a href="mailto:ishans@cracksales.com">ishans@cracksales.com</a>. Tell me if you find a mistake in the data.</p>
 </section>
 <footer>Begusarai, India. Last updated 25 December 2026.</footer>
 </main>
